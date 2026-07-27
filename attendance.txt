@@ -1,0 +1,67 @@
+============================================
+       EMPLOYEE ATTENDANCE RECORDS
+============================================
+
+Employee ID | Name | Date | Check-in | Check-out | Working Hours | Status
+----------------------------------------------------------------------------------------------------
+EMP113 | Deepak Mishra | 2026-07-27 | 11:01:50 | 11:01:52 | 0.00 | Late
+EMP104 | Neha Gupta | 2026-07-26 | 21:31:30 | None | None | Late
+EMP123 | Abhishek Singh | 2026-07-24 | 12:06:08 | 12:06:10 | 0.00 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 12:54:17 | 16:03:48 | 3.20 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 12:52:02 | 16:03:48 | 3.20 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 12:52:06 | 16:03:48 | 3.20 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 12:54:14 | 16:03:48 | 3.20 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 13:01:11 | 16:03:48 | 3.20 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 13:22:21 | 16:03:48 | 3.20 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 13:34:12 | 16:03:48 | 3.20 | Present
+EMP150 | Swati Sharma | 2026-07-16 | 15:49:24 | 16:03:48 | 3.20 | Present
+EMP112 | Komal Jain | 2026-07-01 | 9:00:00 | 18:00:00 | 9.00 | Present
+EMP113 | Deepak Mishra | 2026-07-01 | 8:45:00 | 19:00:00 | 10.25 | Present
+EMP114 | Nisha Arora | 2026-07-01 | 9:25:00 | 18:00:00 | 8.58 | Present
+EMP115 | Saurabh Gupta | 2026-07-01 | 9:00:00 | 18:45:00 | 9.75 | Present
+EMP116 | Riya Verma | 2026-07-01 | 9:05:00 | 18:00:00 | 8.92 | Present
+EMP117 | Mohit Bansal | 2026-07-01 | None | None | 0.00 | Absent
+EMP118 | Aditi Sharma | 2026-07-01 | 8:55:00 | 18:10:00 | 9.25 | Present
+EMP119 | Nitin Singh | 2026-07-01 | 9:40:00 | 18:10:00 | 8.50 | Present
+EMP120 | Simran Kaur | 2026-07-01 | 9:00:00 | 18:00:00 | 9.00 | Present
+EMP121 | Manish Kumar | 2026-07-01 | 9:12:00 | 18:30:00 | 9.30 | Present
+EMP122 | Kavita Joshi | 2026-07-01 | 9:00:00 | 17:50:00 | 8.83 | Present
+EMP123 | Abhishek Singh | 2026-07-01 | 8:50:00 | 18:20:00 | 9.50 | Present
+EMP124 | Shreya Gupta | 2026-07-01 | 9:35:00 | 18:05:00 | 8.50 | Present
+EMP125 | Harsh Agarwal | 2026-07-01 | 8:45:00 | 19:00:00 | 10.25 | Present
+EMP126 | Megha Sharma | 2026-07-01 | 9:00:00 | 18:00:00 | 9.00 | Present
+EMP127 | Rakesh Yadav | 2026-07-01 | 9:18:00 | 18:10:00 | 8.87 | Present
+EMP128 | Payal Verma | 2026-07-01 | 8:55:00 | 18:35:00 | 9.67 | Present
+EMP129 | Ajay Singh | 2026-07-01 | 9:05:00 | 18:00:00 | 8.92 | Present
+EMP130 | Jay | 2026-07-01 | None | None | 0.00 | Absent
+EMP108 | Sneha Kapoor | 2026-07-01 | 9:00:00 | 17:30:00 | 8.50 | Present
+EMP132 | Isha Gupta | 2026-07-01 | 9:25:00 | 18:15:00 | 8.83 | Present
+EMP133 | Gaurav Sharma | 2026-07-01 | 8:45:00 | 18:45:00 | 10.00 | Present
+EMP134 | Ritu Jain | 2026-07-01 | 9:10:00 | 18:00:00 | 8.83 | Present
+EMP135 | Yash Verma | 2026-07-01 | 9:00:00 | 18:30:00 | 9.50 | Present
+EMP136 | Muskan Arora | 2026-07-01 | 9:05:00 | 18:10:00 | 9.08 | Present
+EMP137 | Ashish Mishra | 2026-07-01 | 8:50:00 | 19:00:00 | 10.17 | Present
+EMP138 | Tanya Singh | 2026-07-01 | 9:30:00 | 18:00:00 | 8.50 | Present
+EMP139 | Naveen Gupta | 2026-07-01 | 9:00:00 | 18:20:00 | 9.33 | Present
+EMP140 | Pallavi Sharma | 2026-07-01 | 9:20:00 | 18:00:00 | 8.67 | Present
+EMP141 | Rohan Kapoor | 2026-07-01 | 8:55:00 | 18:40:00 | 9.75 | Present
+EMP142 | Ananya Mehta | 2026-07-01 | 9:05:00 | 18:00:00 | 8.92 | Present
+EMP143 | Tarun Yadav | 2026-07-01 | 9:10:00 | 18:15:00 | 9.08 | Present
+EMP144 | Sakshi Gupta | 2026-07-01 | 8:50:00 | 18:30:00 | 9.67 | Present
+EMP145 | Vivek Sharma | 2026-07-01 | None | None | 0.00 | Absent
+EMP146 | Bhavna Singh | 2026-07-01 | 9:15:00 | 18:00:00 | 8.75 | Present
+EMP101 | Rahul Singh | 2026-07-01 | 9:00:00 | 18:00:00 | 9.00 | Present
+EMP148 | Preeti Verma | 2026-07-01 | 9:00:00 | 18:00:00 | 9.00 | Present
+EMP149 | Hemant Gupta | 2026-07-01 | 9:22:00 | 18:05:00 | 8.72 | Present
+EMP150 | Swati Sharma | 2026-07-01 | 8:55:00 | 18:15:00 | 9.33 | Present
+EMP102 | Priya Sharma | 2026-07-01 | 9:20:00 | 18:00:00 | 8.67 | Present
+EMP103 | Aman Verma | 2026-07-01 | 8:55:00 | 18:30:00 | 9.58 | Present
+EMP104 | Neha Gupta | 2026-07-01 | None | None | 0.00 | Absent
+EMP131 | Sachin Kumar | 2026-07-01 | 9:00:00 | 18:00:00 | 9.00 | Present
+EMP105 | Rohit Kumar | 2026-07-01 | 9:05:00 | 18:15:00 | 9.17 | Present
+EMP106 | Anjali Mehta | 2026-07-01 | 9:30:00 | 18:00:00 | 8.50 | Present
+EMP107 | Vikas Yadav | 2026-07-01 | 8:50:00 | 18:40:00 | 9.83 | Present
+EMP109 | Karan Malhotra | 2026-07-01 | 9:15:00 | 18:20:00 | 9.08 | Present
+EMP110 | Pooja Singh | 2026-07-01 | 8:58:00 | 18:00:00 | 9.03 | Present
+EMP111 | Arjun Sharma | 2026-07-01 | 9:10:00 | 18:25:00 | 9.25 | Present
+EMP147 | Lokesh Kumar | 2026-07-01 | 8:45:00 | 18:50:00 | 10.08 | Present

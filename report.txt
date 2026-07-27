@@ -1,0 +1,519 @@
+
+====================================
+EMPLOYEE ATTENDANCE REPORT
+====================================
+Employee ID: EMP113
+Month: 4
+Year: 2022
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+Total Working Hours: 0
+
+====================================
+EMPLOYEE ATTENDANCE REPORT
+====================================
+Employee ID: EMP113
+Month: 6
+Year: 2010
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+Total Working Hours: 0
+
+
+====================================
+      HR MONTHLY EMPLOYEE REPORT
+====================================
+Month: 6
+Year: 2025
+
+--------------------------------
+Employee ID: EMP 155
+Name: Deepika Padukone
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP 161
+Name: Pooja Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP101
+Name: Rahul Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP102
+Name: Priya Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP103
+Name: Aman Verma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP104
+Name: Neha Gupta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP105
+Name: Rohit Kumar
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP106
+Name: Anjali Mehta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP107
+Name: Vikas Yadav
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP108
+Name: Sneha Kapoor
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP109
+Name: Karan Malhotra
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP110
+Name: Pooja Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP111
+Name: Arjun Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP112
+Name: Komal Jain
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP113
+Name: Deepak Mishra
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP114
+Name: Nisha Arora
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP115
+Name: Saurabh Gupta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP116
+Name: Riya Verma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP117
+Name: Mohit Bansal
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP118
+Name: Aditi Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP119
+Name: Nitin Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP120
+Name: Simran Kaur
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP121
+Name: Manish Kumar
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP122
+Name: Kavita Joshi
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP123
+Name: Abhishek Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP124
+Name: Shreya Gupta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP125
+Name: Harsh Agarwal
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP126
+Name: Megha Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP127
+Name: Rakesh Yadav
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP128
+Name: Payal Verma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP129
+Name: Ajay Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP130
+Name: Jay
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP131
+Name: Sachin Kumar
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP132
+Name: Isha Gupta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP133
+Name: Gaurav Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP134
+Name: Ritu Jain
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP135
+Name: Yash Verma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP136
+Name: Muskan Arora
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP137
+Name: Ashish Mishra
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP138
+Name: Tanya Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP139
+Name: Naveen Gupta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP140
+Name: Pallavi Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP141
+Name: Rohan Kapoor
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP142
+Name: Ananya Mehta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP143
+Name: Tarun Yadav
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP144
+Name: Sakshi Gupta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP145
+Name: Vivek Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP146
+Name: Bhavna Singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP147
+Name: Lokesh Kumar
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP148
+Name: Preeti Verma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP149
+Name: Hemant Gupta
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP150
+Name: Swati Sharma
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: EMP151
+Name: Manvi Negi
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours
+
+--------------------------------
+Employee ID: priya54
+Name: priya singh
+Total Days: 0
+Present Days: 0
+Attendance: 0%
+Late Entries: 0
+Overtime: 0 hours

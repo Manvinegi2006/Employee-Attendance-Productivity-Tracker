@@ -1,0 +1,59 @@
+============================================
+             LOGIN USER RECORDS
+============================================
+
+Username | Password | Role | Employee ID
+------------------------------------------------------------
+abhishek119 | Abhishek@119 | Employee | EMP119
+aditi126 | Aditi@126 | Employee | EMP126
+ajay141 | Ajay@141 | Employee | EMP141
+akash149 | Akash@149 | Employee | EMP149
+aman103 | Aman@103 | Employee | EMP103
+anjali108 | Anjali@108 | Employee | EMP108
+ankit137 | Ankit@137 | Employee | EMP137
+arjun111 | Arjun@111 | Employee | EMP111
+deepak117 | Deepak@117 | Employee | EMP117
+divya142 | Divya@142 | Employee | EMP142
+gaurav133 | Gaurav@133 | Employee | EMP133
+harsh121 | Harsh@121 | Employee | EMP121
+hemant145 | Hemant@145 | Employee | EMP145
+hradmin | hr@123 | HR | N/A
+hrmanager | manager@123 | HR | N/A
+isha128 | Isha@128 | Employee | EMP128
+jyoti148 | Jyoti@148 | Employee | EMP148
+karan107 | Karan@107 | Employee | EMP107
+kavita112 | Kavita@112 | Employee | EMP112
+komal122 | Komal@122 | Employee | EMP122
+lokesh143 | Lokesh@143 | Employee | EMP143
+manish129 | Manish@129 | Employee | EMP129
+megha118 | Megha@118 | Employee | EMP118
+mohit113 | Mohit@113 | Employee | EMP113
+muskan134 | Muskan@134 | Employee | EMP134
+neha104 | Neha@104 | Employee | EMP104
+nisha124 | Nisha@124 | Employee | EMP124
+nitin115 | Nitin@115 | Employee | EMP115
+pallav150 | Pallav@150 | Employee | EMP150
+pallavi144 | Pallavi@144 | Employee | EMP144
+payal136 | Payal@136 | Employee | EMP136
+pooja110 | Pooja@110 | Employee | EMP110
+preeti140 | Preeti@140 | Employee | EMP140
+priya102 | Priya@102 | Employee | EMP102
+priya5343 | priya543 | Employee | priya54
+rahul101 | Rahul@101 | Employee | EMP101
+rajesh125 | Rajesh@125 | Employee | EMP125
+rakesh131 | Rakesh@131 | Employee | EMP131
+rashmi146 | Rashmi@146 | Employee | EMP146
+ritu138 | Ritu@138 | Employee | EMP138
+riya114 | Riya@114 | Employee | EMP114
+rohit105 | Rohit@105 | Employee | EMP105
+sakshi120 | Sakshi@120 | Employee | EMP120
+sandeep139 | Sandeep@139 | Employee | EMP139
+saurabh127 | Saurabh@127 | Employee | EMP127
+shreya132 | Shreya@132 | Employee | EMP132
+simran116 | Simran@116 | Employee | EMP116
+sneha106 | Sneha@106 | Employee | EMP106
+tanvi130 | Tanvi@130 | Employee | EMP130
+varun135 | Varun@135 | Employee | EMP135
+vikas109 | Vikas@109 | Employee | EMP109
+vivek147 | Vivek@147 | Employee | EMP147
+yash123 | Yash@123 | Employee | EMP123
